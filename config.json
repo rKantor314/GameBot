@@ -1,0 +1,20 @@
+{
+    "downscale_factor": 0.5,
+    "max_iterations": 30,
+    "states": {
+        "wait_start": {
+            "template": "templates/start_button.png",
+            "action": "click",
+            "delay_after_action": 0.05,
+            "next": "button"
+        },
+        "button": {
+            "template": "templates/cropped_circle.png",
+            "action": "click",
+            "delay_after_action": 0.05,
+            "threshold": 0.9,
+            "use_mask": true,
+            "next": "button"
+        }
+    }
+}
